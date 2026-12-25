@@ -1,4 +1,4 @@
-<img src="./assets/field.svg" width="100%" alt="Partha Sharma · Machine learning and data analytics · Pune, India">
+<img src="./assets/midnight.svg" width="100%" alt="Partha Sharma · Machine learning and data analytics · Pune, India. A pixel kitten in headphones types on a laptop at sunset.">
 
 I study computer science at MIT-ADT University and graduate in 2028. I’m looking for a **paid, part-time internship in machine learning or data analytics**, remote or in Pune. [Connect on LinkedIn ↗](https://www.linkedin.com/in/partha-sharma-7aa407342/)
 
@@ -7,7 +7,7 @@ I study computer science at MIT-ADT University and graduate in 2028. I’m looki
 <table>
   <tr>
     <td width="27%" align="center">
-      <a href="https://github.com/Partha-sh/IOT-Anomaly-Detection-system"><img src="./assets/autoencoder.svg" width="220" alt="Autoencoder with layers of 5, 4, 2, 4 and 5 units"></a>
+      <a href="https://github.com/Partha-sh/IOT-Anomaly-Detection-system"><img src="./assets/network.svg" width="220" alt="Autoencoder with layers of 5, 4, 2, 4 and 5 units"></a>
     </td>
     <td>
       <strong><a href="https://github.com/Partha-sh/IOT-Anomaly-Detection-system">Machine anomaly detection ↗</a></strong><br>
@@ -17,7 +17,7 @@ I study computer science at MIT-ADT University and graduate in 2028. I’m looki
   </tr>
   <tr>
     <td width="27%" align="center">
-      <a href="https://github.com/Partha-sh/ecommerce-revenue-leakage-analyzer"><img src="./assets/revenue.svg" width="220" alt="Monthly net revenue from synthetic orders in 2024 and 2025"></a>
+      <a href="https://github.com/Partha-sh/ecommerce-revenue-leakage-analyzer"><img src="./assets/orders.svg" width="220" alt="Monthly net revenue from synthetic orders in 2024 and 2025"></a>
     </td>
     <td>
       <strong><a href="https://github.com/Partha-sh/ecommerce-revenue-leakage-analyzer">E-commerce revenue leakage ↗</a></strong><br>
@@ -27,7 +27,7 @@ I study computer science at MIT-ADT University and graduate in 2028. I’m looki
   </tr>
   <tr>
     <td width="27%" align="center">
-      <a href="https://github.com/Partha-sh/NLP---Multi-Label-text-Classification"><img src="./assets/labels.svg" width="220" alt="One comment, six possible labels, multiple matches"></a>
+      <a href="https://github.com/Partha-sh/NLP---Multi-Label-text-Classification"><img src="./assets/comments.svg" width="220" alt="One comment, six possible labels, multiple matches"></a>
     </td>
     <td>
       <strong><a href="https://github.com/Partha-sh/NLP---Multi-Label-text-Classification">Multi-label comment classifier ↗</a></strong><br>
@@ -36,3 +36,5 @@ I study computer science at MIT-ADT University and graduate in 2028. I’m looki
     </td>
   </tr>
 </table>
+
+<img src="./assets/chase.svg" width="100%" alt="An orange kitten chases a flying bug across the city at night.">
