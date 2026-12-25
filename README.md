@@ -1,25 +1,38 @@
-# Partha Sharma
+<img src="./assets/field.svg" width="100%" alt="Partha Sharma · Machine learning and data analytics · Pune, India">
 
-I build Python APIs and data pipelines. I study computer science at MIT-ADT University in Pune and expect to graduate in 2028.
+I study computer science at MIT-ADT University and graduate in 2028. I’m looking for a **paid, part-time internship in machine learning or data analytics**, remote or in Pune. [Connect on LinkedIn ↗](https://www.linkedin.com/in/partha-sharma-7aa407342/)
 
-**Open to paid, part-time internships** in backend development or data engineering, remote or in Pune. [Connect on LinkedIn](https://www.linkedin.com/in/partha-sharma-7aa407342/)
+## Selected work
 
-## Selected projects
-
-### [Online exam API](https://github.com/Partha-sh/online-exam-proctor-system-app)
-
-I built timed exams, automatic grading and access rules with FastAPI and MongoDB. Two teachers can both be signed in, but only the teacher who owns an exam can edit it. The tests run without a live Atlas connection.
-
-[API tests](https://github.com/Partha-sh/online-exam-proctor-system-app/tree/main/tests) · [Authentication flow](https://github.com/Partha-sh/online-exam-proctor-system-app#authentication-api-phase-2)
-
-### [E-commerce revenue analyzer](https://github.com/Partha-sh/ecommerce-revenue-leakage-analyzer)
-
-How much revenue remains after discounts and refunds? I built a Python pipeline that loads seven tables into PostgreSQL in one transaction. It keeps items and refunds separate so an order with several items doesn't count the same refund multiple times.
-
-[Pipeline code](https://github.com/Partha-sh/ecommerce-revenue-leakage-analyzer/tree/main/src) · [Dashboard](https://github.com/Partha-sh/ecommerce-revenue-leakage-analyzer/tree/main/dashboard)
-
-### [Multi-label comment classifier](https://github.com/Partha-sh/NLP---Multi-Label-text-Classification)
-
-A comment can belong to several categories at once. I trained six logistic regression classifiers on TF-IDF features, evaluated them with F1 and recall, and served predictions through FastAPI.
-
-[Classifier code](https://github.com/Partha-sh/NLP---Multi-Label-text-Classification/tree/main/toxic-comment-classifier) · [Example API request](https://github.com/Partha-sh/NLP---Multi-Label-text-Classification#fastapi-backend)
+<table>
+  <tr>
+    <td width="27%" align="center">
+      <a href="https://github.com/Partha-sh/IOT-Anomaly-Detection-system"><img src="./assets/autoencoder.svg" width="220" alt="Autoencoder with layers of 5, 4, 2, 4 and 5 units"></a>
+    </td>
+    <td>
+      <strong><a href="https://github.com/Partha-sh/IOT-Anomaly-Detection-system">Machine anomaly detection ↗</a></strong><br>
+      I trained a TensorFlow autoencoder on healthy machines. It compresses five sensor readings into two numbers and flags samples it struggles to reconstruct.<br>
+      <a href="https://github.com/Partha-sh/IOT-Anomaly-Detection-system/blob/main/app.py">See how a reading gets flagged</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="27%" align="center">
+      <a href="https://github.com/Partha-sh/ecommerce-revenue-leakage-analyzer"><img src="./assets/revenue.svg" width="220" alt="Monthly net revenue from synthetic orders in 2024 and 2025"></a>
+    </td>
+    <td>
+      <strong><a href="https://github.com/Partha-sh/ecommerce-revenue-leakage-analyzer">E-commerce revenue leakage ↗</a></strong><br>
+      One order, three items, one refund. A careless join counts the refund three times. My Python and PostgreSQL pipeline keeps refunds separate from line items.<br>
+      <a href="https://github.com/Partha-sh/ecommerce-revenue-leakage-analyzer/blob/main/src/analytics/queries/monthly_revenue_trends.sql">Monthly revenue SQL</a> · <a href="https://github.com/Partha-sh/ecommerce-revenue-leakage-analyzer/blob/main/src/integration/integrate.py">Join checks</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="27%" align="center">
+      <a href="https://github.com/Partha-sh/NLP---Multi-Label-text-Classification"><img src="./assets/labels.svg" width="220" alt="One comment, six possible labels, multiple matches"></a>
+    </td>
+    <td>
+      <strong><a href="https://github.com/Partha-sh/NLP---Multi-Label-text-Classification">Multi-label comment classifier ↗</a></strong><br>
+      A comment can be both an insult and a threat. I used TF-IDF and logistic regression to score six labels independently and served the predictions through FastAPI.<br>
+      <a href="https://github.com/Partha-sh/NLP---Multi-Label-text-Classification/blob/main/toxic-comment-classifier/app.py">Prediction endpoint</a>
+    </td>
+  </tr>
+</table>
