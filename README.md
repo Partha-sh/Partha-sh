@@ -1,8 +1,12 @@
-<a name="title-screen"></a><a href="#stage-select"><img src="./assets/handheld.svg" width="100%" alt="Partha Sharma · Machine learning and data analytics · Pune, India. Press Start to jump to my projects."></a>
+<div><a name="title-screen"></a></div>
+
+<a href="#stage-select"><img src="./assets/handheld.svg" width="100%" alt="Partha Sharma · Machine learning and data analytics · Pune, India. Press Start to jump to my projects."></a>
 
 I study computer science at MIT-ADT University and graduate in 2028. I’m looking for a **paid, part-time internship in machine learning or data analytics**, remote or in Pune. [Connect on LinkedIn](https://www.linkedin.com/in/partha-sharma-7aa407342/)
 
-<a name="stage-select"></a><img src="./assets/select.svg" width="100%" alt="Stage select. Choose a cartridge to open the project on GitHub.">
+<div><a name="stage-select"></a></div>
+
+<img src="./assets/select.svg" width="100%" alt="Stage select. Choose a cartridge to open the project on GitHub.">
 
 <a href="https://github.com/Partha-sh/IOT-Anomaly-Detection-system"><img src="./assets/sensors.svg" width="100%" alt="Stage 01 · Machine anomaly detection · TensorFlow autoencoder with layers of 5, 4, 2, 4 and 5 units. Open repository."></a>
 
